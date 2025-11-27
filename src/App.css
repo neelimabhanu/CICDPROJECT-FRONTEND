@@ -1,0 +1,40 @@
+/* Admin Dashboard Specific Styles */
+.admin-dashboard {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.admin-tabs {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px 0;
+}
+
+/* User Dashboard Specific Styles */
+.user-dashboard {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: white;
+}
+
+.user-dashboard .dashboard-header {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+/* Role-based badges */
+.role-badge.admin {
+  background: #ff6b6b;
+  color: white;
+}
+
+.role-badge.instructor {
+  background: #4ecdc4;
+  color: white;
+}
+
+.role-badge.student {
+  background: #45b7d1;
+  color: white;
+}
